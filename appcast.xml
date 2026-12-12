@@ -3,6 +3,15 @@
     <channel>
         <title>Dockyard</title>
         <item>
+            <title>1.4.2</title>
+            <pubDate>Sat, 12 Dec 2026 23:03:22 +0100</pubDate>
+            <sparkle:version>1.4.2</sparkle:version>
+            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/memfrag/Dockyard/releases/download/1.4.2/Dockyard-1.4.2.dmg" length="5306320" type="application/octet-stream" sparkle:edSignature="7pZpi5UvpN5W2mqVnTT8pi9cqHNUdas2hvRVbp8QIfcp/hhzWf+ByVlel+KQJfMBAcCCiI5GHrWZ1AxUZzuSBg=="/>
+        </item>
+        <item>
             <title>1.4.1</title>
             <pubDate>Sat, 05 Sep 2026 13:18:15 +0200</pubDate>
             <sparkle:version>1.4.1</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/memfrag/Dockyard/releases/download/1.4.0/Dockyard-1.4.0.dmg" length="5188998" type="application/octet-stream" sparkle:edSignature="e0MekfU8QnjZv2i8Fq4zQsUFn1ijYhsXsFwWa3SXghhB5//VvKSYZSTtpvSY+VoTxYPHdK3lWxbPHCjXe5Z4AA=="/>
-        </item>
-        <item>
-            <title>1.3.0</title>
-            <pubDate>Sun, 16 Aug 2026 02:39:21 +0200</pubDate>
-            <sparkle:version>1.3.0</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/memfrag/Dockyard/releases/download/1.3.0/Dockyard-1.3.0.dmg" length="5094430" type="application/octet-stream" sparkle:edSignature="s4/pQDsietj5Xxu+wZ4hqxtohcIn/G8UU4OW31k98kHmVfsLxK+V7PDtXJS/aUNrO2eeE8MHbTTXnDTA+uK/Dw=="/>
         </item>
     </channel>
 </rss>
