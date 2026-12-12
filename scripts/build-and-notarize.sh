@@ -21,7 +21,7 @@ APP_NAME="Dockyard"
 BUNDLE_ID="io.apparata.Dockyard"
 GITHUB_REPO="memfrag/Dockyard"
 KEYCHAIN_PROFILE="notary"
-SPARKLE_VERSION="2.9.0"
+SPARKLE_VERSION="2.10.1"
 
 # --- Paths -------------------------------------------------------------------
 
